@@ -1,0 +1,4 @@
+
+[[bin]]
+name = "sigmaos-hype"
+path = "src/main.rs"
