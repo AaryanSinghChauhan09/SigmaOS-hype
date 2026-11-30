@@ -1,3 +1,9 @@
+[package]
+name = "sigmaos-hype"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS Hype framework launcher"
 
 [[bin]]
 name = "sigmaos-hype"
