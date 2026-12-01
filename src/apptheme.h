@@ -6,7 +6,7 @@
 #include <QTimer>
 #include <QVariantMap>
 
-// The hex colors in an Omarchy colors.toml in file order, as written, quoted
+// The hex colors in an SigmaOS colors.toml in file order, as written, quoted
 // or bare, with or without a trailing note.
 QList<QPair<QString, QString>> readThemeColors(const QString &path);
 

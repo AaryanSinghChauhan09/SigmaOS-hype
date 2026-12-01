@@ -20,8 +20,8 @@ class CliTests(unittest.TestCase):
         # No display, on a desktop that asks Qt for Wayland: commands must pick offscreen themselves.
         self.env = {key: value for key, value in os.environ.items() if key not in ('DISPLAY', 'WAYLAND_DISPLAY')}
         self.env.update(QT_QPA_PLATFORM='wayland;xcb', XDG_CONFIG_HOME=str(self.root / 'config'),
-                        OMARCHY_PATH=str(self.root / 'omarchy'), HOME=str(self.root / 'home'))
-        theme = self.root / 'omarchy/themes/paper'
+                        SIGMAOS_PATH=str(self.root / 'sigmaos'), HOME=str(self.root / 'home'))
+        theme = self.root / 'sigmaos/themes/paper'
         theme.mkdir(parents=True)
         (theme / 'colors.toml').write_text('background = "#ffffff"\nforeground = "#111111"\n')
         self.deck = self.root / 'talk/presentation.md'

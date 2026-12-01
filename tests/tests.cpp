@@ -226,7 +226,7 @@ QStringList placeholders(const QString &text) {
     return found;
 }
 
-// Omarchy's 49 translations (default/i18n/locales.json), as the sync's LANGUAGES has them.
+// SigmaOS's 49 translations (default/i18n/locales.json), as the sync's LANGUAGES has them.
 const QStringList &languageCodes() {
     static const QStringList codes{"ar", "bg", "bn", "ca", "cs", "da", "de", "el", "es-MX", "et", "fa", "fi", "fil",
                                    "fr", "ga", "he", "hi", "hr", "hu", "id", "is", "it", "ja", "ko", "lt", "lv", "ms",
@@ -250,7 +250,7 @@ QStringList catalogProblems(const QString &folder) {
         if (code == "en")
             continue;
         if (!codes.contains(code)) {
-            problems << file.fileName() + ": not one of Omarchy's language codes";
+            problems << file.fileName() + ": not one of SigmaOS's language codes";
             continue;
         }
         const QJsonObject catalog = readCatalog(file.filePath(), &problems);
@@ -457,16 +457,16 @@ static void write(const QString &path, const QString &content) {
         }
     }
     void slidesReadThemeColorFormats() {
-        QTemporaryDir omarchy;
-        const bool wasSet = qEnvironmentVariableIsSet("OMARCHY_PATH");
-        const QByteArray previous = qgetenv("OMARCHY_PATH");
+        QTemporaryDir sigmaos;
+        const bool wasSet = qEnvironmentVariableIsSet("SIGMAOS_PATH");
+        const QByteArray previous = qgetenv("SIGMAOS_PATH");
         const auto restore = qScopeGuard([&] {
-            if (wasSet) qputenv("OMARCHY_PATH", previous);
-            else qunsetenv("OMARCHY_PATH");
+            if (wasSet) qputenv("SIGMAOS_PATH", previous);
+            else qunsetenv("SIGMAOS_PATH");
         });
-        qputenv("OMARCHY_PATH", omarchy.path().toUtf8());
-        QVERIFY(QDir().mkpath(omarchy.filePath("themes/hype-formats")));
-        write(omarchy.filePath("themes/hype-formats/colors.toml"),
+        qputenv("SIGMAOS_PATH", sigmaos.path().toUtf8());
+        QVERIFY(QDir().mkpath(sigmaos.filePath("themes/hype-formats")));
+        write(sigmaos.filePath("themes/hype-formats/colors.toml"),
               "background = #101020\nforeground = '#eeeeee' # note\naccent = \"#7788ff\"\n");
         Deck named;
         named.editSource("---\ntheme: hype-formats\n---\n\n# One\n");
@@ -483,16 +483,16 @@ static void write(const QString &path, const QString &content) {
             if (previousState.isNull()) qunsetenv("XDG_STATE_HOME");
             else qputenv("XDG_STATE_HOME", previousState);
         });
-        qputenv("XDG_STATE_HOME", omarchy.path().toUtf8());
-        QVERIFY(QDir().mkpath(omarchy.filePath("omarchy/current")));
-        write(omarchy.filePath("omarchy/current/theme.name"), "hype-formats\n");
+        qputenv("XDG_STATE_HOME", sigmaos.path().toUtf8());
+        QVERIFY(QDir().mkpath(sigmaos.filePath("sigmaos/current")));
+        write(sigmaos.filePath("sigmaos/current/theme.name"), "hype-formats\n");
         Deck fresh;
         QCOMPARE(fresh.themeName(), QString("hype-formats"));
         QVERIFY(fresh.source().contains("color_background: \"#101020\""));
         // A theme installed while Hype is open is found for the next new deck.
-        QVERIFY(QDir().mkpath(omarchy.filePath("themes/hype-later")));
-        write(omarchy.filePath("themes/hype-later/colors.toml"), "background = #203040\n");
-        write(omarchy.filePath("omarchy/current/theme.name"), "hype-later\n");
+        QVERIFY(QDir().mkpath(sigmaos.filePath("themes/hype-later")));
+        write(sigmaos.filePath("themes/hype-later/colors.toml"), "background = #203040\n");
+        write(sigmaos.filePath("sigmaos/current/theme.name"), "hype-later\n");
         QSignalSpy themes(&fresh, &Deck::themesChanged);
         fresh.newDeck();
         QCOMPARE(themes.count(), 1);
@@ -4695,11 +4695,11 @@ static void write(const QString &path, const QString &content) {
     void translatorFollowsAFirstPick() {
         LanguageGuard guard;
         QTemporaryDir dir;
-        Translator translator(dir.path() + "/omarchy/language", dir.path());
+        Translator translator(dir.path() + "/sigmaos/language", dir.path());
         QCOMPARE(translator.language(), QString("en"));
-        // Omarchy may create the file's directory only when a language is first picked.
-        QVERIFY(QDir(dir.path()).mkpath("omarchy"));
-        writeFile(dir.path() + "/omarchy/language", "da\n");
+        // SigmaOS may create the file's directory only when a language is first picked.
+        QVERIFY(QDir(dir.path()).mkpath("sigmaos"));
+        writeFile(dir.path() + "/sigmaos/language", "da\n");
         QTRY_COMPARE(translator.language(), QString("da"));
     }
 
@@ -4783,7 +4783,7 @@ static void write(const QString &path, const QString &content) {
                                         "pl: %Ln items in %1: one has other placeholders than the English",
                                         "pl: %Ln items: needs exactly the plural forms few, many, one, other",
                                         "pl: Open %1: has other placeholders than the English",
-                                        "xx.json: not one of Omarchy's language codes"}));
+                                        "xx.json: not one of SigmaOS's language codes"}));
     }
 
     void everyCatalogIsCompiledIn() {

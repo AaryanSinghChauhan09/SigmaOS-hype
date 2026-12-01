@@ -86,7 +86,7 @@ int main(int argc, char **argv) {
     args.process(arguments);
     const bool exportWorker = args.isSet(snapshotOption);
     const bool exporting = args.isSet("pdf") || args.isSet("pptx") || args.isSet("render") || args.isSet("save");
-    // The window, and the export worker whose progress it shows, follow the Omarchy language; commands and
+    // The window, and the export worker whose progress it shows, follow the SigmaOS language; commands and
     // command-line exports stay in English for the scripts and agents that read them.
     std::optional<Translator> translator;
     if (!exporting || exportWorker) {

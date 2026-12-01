@@ -169,7 +169,7 @@ static QString themedHeader(QString header, const QString &name, const QString &
         header = setScalar(header, "color_" + key, value);
     return header;
 }
-// A new presentation starts in the desktop's current Omarchy theme.
+// A new presentation starts in the desktop's current SigmaOS theme.
 static QString starterSource(const QMap<QString, QString> &themes) {
     QFile current(qEnvironmentVariable("XDG_STATE_HOME", QDir::homePath() + "/.local/state") +
                   "/sigmaos/current/theme.name");

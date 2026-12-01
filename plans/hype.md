@@ -167,7 +167,7 @@ Lay out once on a logical 1920 × 1080 canvas, then scale that result uniformly 
 
 Code fitting measures the widest line and total block height using actual font metrics, then chooses the largest size that fits both dimensions. Preserve indentation, expand tabs consistently, and never wrap or clip code silently. Warn when fitting would make it too small to read. Inline backtick spans inherit the surrounding text scale. Use GNU source-highlight for language-tagged fences, with token colors mapped to the selected theme. Run it off the UI thread during preview rendering and cache results by language and code; text fitting never reruns highlighting. Unlabelled or unsupported languages remain plain. Preserve the measured fonts and layout when applying colors. The runtime package is `source-highlight`.
 
-Discover installed themes using Omarchy's actual theme locations: `$OMARCHY_PATH/themes/` and `~/.config/omarchy/themes/`, with user themes taking precedence. The checked-out Omarchy currently stores the selected theme under `~/.local/state/omarchy/current/theme`; use the installation/XDG paths rather than copying a path assumption from an older app.
+Discover installed themes using SigmaOS's actual theme locations: `$SIGMAOS_PATH/themes/` and `~/.config/sigmaos/themes/`, with user themes taking precedence. The checked-out SigmaOS currently stores the selected theme under `~/.local/state/sigmaos/current/theme`; use the installation/XDG paths rather than copying a path assumption from an older app.
 
 Read each theme's `colors.toml`. Map background, foreground, accent, and semantic colors to slides and code highlighting. Theme selection previews the entire deck. Choosing a presentation theme must not change the desktop theme.
 
@@ -175,9 +175,9 @@ For fitted images and videos, `background=blur` stretches a blurred copy across 
 
 Finished videos hold their last frame using Qt 6.9's video output retention. Space restarts them from the beginning, while paused videos resume. Clear retained frames when changing media.
 
-The app interface follows the active desktop theme independently, watching its colors file and theme symlink for changes. Palette and font icons open the presentation pickers; the footer uses Omawrite's save/open icons. The title includes slide count and the combined size of the Markdown and unique referenced media. File pickers use the XDG desktop portal, as in Omacut, with “Open File” and “Save File” titles. Omarchy recognizes the portal's windows and opens them centered and floating.
+The app interface follows the active desktop theme independently, watching its colors file and theme symlink for changes. Palette and font icons open the presentation pickers; the footer uses Omawrite's save/open icons. The title includes slide count and the combined size of the Markdown and unique referenced media. File pickers use the XDG desktop portal, as in Omacut, with “Open File” and “Save File” titles. SigmaOS recognizes the portal's windows and opens them centered and floating.
 
-Snapshot the resolved palette into the deck's YAML front matter when choosing a theme. Keep its name as attribution and offer an explicit refresh from the installed theme. This makes colors portable and stable after desktop theme changes. Store font choices too; report substitution when a font is missing. Omarchy's palette does not prescribe a presentation font. Offer to copy a chosen theme wallpaper into `images/` as a background.
+Snapshot the resolved palette into the deck's YAML front matter when choosing a theme. Keep its name as attribution and offer an explicit refresh from the installed theme. This makes colors portable and stable after desktop theme changes. Store font choices too; report substitution when a font is missing. SigmaOS's palette does not prescribe a presentation font. Offer to copy a chosen theme wallpaper into `images/` as a background.
 
 ## Modeling and tooling
 
@@ -224,7 +224,7 @@ Export jobs use a temporary destination, report progress, permit cancellation, a
 4. **Complete media, themes, and presenting.** Import/paste/drop, playback and posters, installed theme picker and saved palettes, code highlighting, fullscreen navigation. Move a deck folder and verify it still works.
 5. **Package and validate real usage.** Recreate representative slides from the 2024–2026 decks as private local fixtures. Test a 150-slide presentation, export cancellation/failure, PDFs at presentation and print scale, and self-contained PPTX playback on another machine. Provide the Omacut-style build/test/install scripts and Arch package.
 
-Version one is complete when a talk can be authored entirely in Markdown or through visual slide operations, reordered without source loss, presented with local images and videos, themed from installed Omarchy palettes, and exported as rendered PDF/PPTX files. Keep direct canvas text editing, crash recovery, transitions, freeform object placement, collaboration, existing Keynote/PPTX import, and presenter view for later.
+Version one is complete when a talk can be authored entirely in Markdown or through visual slide operations, reordered without source loss, presented with local images and videos, themed from installed SigmaOS palettes, and exported as rendered PDF/PPTX files. Keep direct canvas text editing, crash recovery, transitions, freeform object placement, collaboration, existing Keynote/PPTX import, and presenter view for later.
 
 
 ## More examples from the existing decks

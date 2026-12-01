@@ -15,7 +15,7 @@ Markdown in. A presentation out.
 - Write in Markdown
 - Drag slides to reorder
 - Duplicate the good ones
-- Pick an Omarchy theme
+- Pick an SigmaOS theme
 
 ---
 
