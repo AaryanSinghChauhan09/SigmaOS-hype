@@ -2,3 +2,4 @@
 /trials/
 *.user
 __pycache__/
+/target/
