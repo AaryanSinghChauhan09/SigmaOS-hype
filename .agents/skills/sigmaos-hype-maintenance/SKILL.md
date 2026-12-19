@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hype-maintenance
-description: Maintain SigmaOS-hype (sigmaos): Maintain SigmaOS-hype implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-hype (sigmaos): Maintain SigmaOS-hype implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-hype Maintenance & Parity Skill
