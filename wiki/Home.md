@@ -1,6 +1,6 @@
 # SigmaOS-hype
 
-SigmaOS -hype component.
+> Forked from SigmaOS (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
