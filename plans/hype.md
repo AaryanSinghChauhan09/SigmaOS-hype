@@ -2,7 +2,7 @@
 
 A small, local presentation app. Write Markdown, arrange slides visually, present fullscreen, and export PDF or PowerPoint. A presentation is a directory you can copy, sync, or put in Git.
 
-This is the product plan. A first working build now exists; see [README.md](../README.md) for supported behavior and [TRIALS.md](../TRIALS.md) for the Rails World trials. PDF and PowerPoint are rendered output formats; Markdown remains the editable source.
+This is the product plan. A first working build now exists; see [README.md](../README.md) for supported behavior and [TRIALS.md](../docs/TRIALS.md) for the Rails World trials. PDF and PowerPoint are rendered output formats; Markdown remains the editable source.
 
 Visual concepts: [visual editor](renderings/visual-editor.png) and [Markdown editor](renderings/markdown-editor.png). Treat these as layout and visual direction, not exact widget or syntax specifications: the implementation will use Linux window decoration and valid Markdown fences. The mockups do not yet show the optional per-slide text editor.
 
