@@ -1,6 +1,6 @@
 # SigmaOS-hype Component Wiki
 
-SigmaOS SigmaOS-hype component
+Markdown-based presentation app for SigmaOS — visual editor, PDF and PowerPoint export
 
 ## Overview
 
