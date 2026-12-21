@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-hype
 - **Description:** > Forked from SigmaOS (MIT). See `SIGMAOS_FORK.md`
-- **Implementation:** Rust crate — 1 source file(s), ~111 LOC
+- **Implementation:** Rust — 1 source file(s), ~111 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 3
 - **Last commit:** docs: fix broken relative links in imported and component docs (2026-12-21)
