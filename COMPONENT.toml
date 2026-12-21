@@ -1,6 +1,6 @@
 [component]
 name = "hype"
-description = "SigmaOS component (fork of omacom/hype)"
+description = "Markdown-based presentation app for SigmaOS — visual editor, PDF and PowerPoint export"
 id = "sigmaos-hype"
 kind = "component"
 license = "GPL-3.0-or-later"

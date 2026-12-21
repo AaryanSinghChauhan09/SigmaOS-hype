@@ -1,7 +1,5 @@
 # Sigmaos Hype
 
-> Forked from SigmaOS (MIT). See `SIGMAOS_FORK.md`.
-
 Simple presentations, written in Markdown. Big headlines, images, video, and code—with a visual editor to put everything in order.
 
 Hype is a native app for SigmaOS. Your presentation is a Markdown file with its media alongside it. Choose an installed SigmaOS theme, pick a font, and export to PDF or PowerPoint.

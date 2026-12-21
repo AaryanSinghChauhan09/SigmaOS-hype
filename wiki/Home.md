@@ -1,7 +1,5 @@
 # SigmaOS-hype
 
-> Forked from SigmaOS (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-hype` is a SigmaOS component repository. It follows the fleet-wide
