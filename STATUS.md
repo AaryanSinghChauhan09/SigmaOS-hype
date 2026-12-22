@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Hype component for SigmaOS
+- **Description:** Markdown-based presentation app for SigmaOS — visual editor, PDF and PowerPoint export
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `hype` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
