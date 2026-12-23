@@ -1,5 +1,5 @@
 [component]
-name = "hype"
+name = "SigmaOS-hype"
 description = "Markdown-based presentation app for SigmaOS — visual editor, PDF and PowerPoint export"
 id = "sigmaos-hype"
 kind = "component"
