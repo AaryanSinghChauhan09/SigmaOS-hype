@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Markdown-based presentation app for SigmaOS — visual editor, PDF and PowerPoint export
- Markdown-based presentation app for SigmaOS — visual editor, PDF and PowerPoint export
+ SigmaOS component: Markdown-based presentation app for SigmaOS — visual editor, PDF and PowerPoint export
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
