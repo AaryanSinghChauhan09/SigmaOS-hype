@@ -1,6 +1,7 @@
 ## SigmaOS-hype
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-hype — Development Plan
 - [hype_Wiki](hype_Wiki.md) — SigmaOS-hype Component Wiki
 
 ## Fleet
